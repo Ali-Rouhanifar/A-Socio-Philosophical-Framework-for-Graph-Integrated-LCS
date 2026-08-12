@@ -29,6 +29,7 @@ The integration of Graph Neural Networks (GNNs) into Reinforcement Learning (RL)
 Recent studies have begun exploring "Graph-based Rule Learning," where rules are not just strings of features but are associated with sub-graphs [5]. Our work extends this by proposing that the *evolution* of these rules should follow the principles of topological reconfiguration, inspired by the structural shifts observed in complex socio-political systems.
 
 5. References
+
 [1] Laurence, P. (2021). The Evolution of Learning Classifier Systems: From Genetic Algorithms to Deep Learning Integration. Journal of Evolutionary Computation. (Refers to the transition of LCS to modern deep architectures).
 
 [2] Bronstein, M. M., et al. (2023). Geometric Deep Learning: Grids, Groups, Graphs, Geodesics, and Gauges. Cambridge University Press. (The foundational text for modern Graph Learning).
